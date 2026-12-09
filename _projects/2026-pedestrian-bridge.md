@@ -1,12 +1,12 @@
 ---
 layout: project
-title: Pedestrian Truss Bridge Design
+title: Truss Bridge Design
 description: Design and structural optimization of a lightweight pedestrian bridge.
 technologies:
   - Structural Mechanics
   - Engineering Design
   - Statics
-featured: true
+featured: false
 ---
 
 ## Executive Summary
