@@ -1,23 +1,24 @@
 ---
 layout: project
 title: Truss Bridge Design
-description: Design and structural optimization of a lightweight pedestrian bridge.
+description: Design and optimization of a lightweight bridge undergoing pedestrian load for a statics and mechanics class.
 technologies:
-  - Structural Mechanics
   - Engineering Design
-  - Statics
+  - Static Analysis
 featured: false
+image: 
+imagealt: Illustration of a
 ---
 
 ## Executive Summary
 
 ## Design Objectives
 
-The objective of this project is to design a lightweight pedestrian bridge across a narrow gorge in Ithaca, New York, while satisfying structural safety and deflection requirements and minimizing material usage.
+The objective of this project is to design a lightweight pedestrian bridge that can support pedestrians safely, while minimizing the amount of material used in its construction. This requires satisfying the minimum factor of safety and the maximum allowable vertical deflection, while under maximum load.
 
-### Design Objectives
+### Design Requirements
 
-| Parameter | Requirement |
+| Parameter | Design specification |
 |---|---|
 | Bridge span | 12 m |
 | Truss height | 2.0–3.0 m |
@@ -28,7 +29,7 @@ The objective of this project is to design a lightweight pedestrian bridge acros
 | Support conditions | Pin and roller |
 | Structural configuration | Planar, pin-jointed truss |
 
-## Initial Design and Truss Geometry
+## Initial Sketches and Truss Geometry
 
 ## Dimensioned Engineering Drawing
 
@@ -40,11 +41,9 @@ The objective of this project is to design a lightweight pedestrian bridge acros
 
 ## Cross-Section Selection and Stress Analysis
 
-## Factor of Safety and Buckling Analysis
+## Factor of Safety and Vertical Deflection Analysis
 
-## Vertical Deflection Analysis
-
-## Total Structural Mass
+## Total Structural Mass Calculation
 
 ## Design Iterations and Optimization
 
