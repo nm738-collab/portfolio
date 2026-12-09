@@ -6,7 +6,7 @@ technologies:
   - Engineering Design
   - Static Analysis
 featured: false
-image: 
+image: /assets/images/initial-sketch.jpg
 imagealt: Illustration of a
 ---
 
@@ -14,7 +14,7 @@ imagealt: Illustration of a
 
 ## Design Objectives
 
-The objective of this project is to design a lightweight pedestrian bridge that can support pedestrians safely, while minimizing the amount of material used in its construction. This requires satisfying the minimum factor of safety and the maximum allowable vertical deflection, while under maximum load.
+The objective of this project is to design a lightweight pedestrian bridge that can support pedestrians safely, while minimizing the amount of material used in its construction. This requires satisfying the minimum factor of safety and the maximum allowable vertical deflection while under maximum load.
 
 ### Design Requirements
 
@@ -31,7 +31,7 @@ The objective of this project is to design a lightweight pedestrian bridge that 
 
 ## Initial Sketches and Truss Geometry
 
-## Dimensioned Engineering Drawing
+Upon initial research, I chose to utilize a warren truss design due to its simple, repeating equilateral triangular geometry. I hoped that this simplicity and symmetricity would allow for equal distribution of the load while utilizing minimal amounts of material compared to other trusses which tend to have more members. Due to the design requirements, I chose each equilateral triangle of the truss to have a side length of 3m, making for a total of 7 equilateral triangles across the 12m span.
 
 ## Free-Body Diagram and Support Reactions
 
@@ -44,8 +44,6 @@ The objective of this project is to design a lightweight pedestrian bridge that 
 ## Factor of Safety and Vertical Deflection Analysis
 
 ## Total Structural Mass Calculation
-
-## Design Iterations and Optimization
 
 ## Final Design and Engineering Recommendations
 
